@@ -37,6 +37,18 @@
             <version>2.0.18</version>
         </dependency>
         <dependency>
+            <groupId>io.javalin</groupId>
+            <artifactId>javalin-testtools</artifactId>
+            <version>7.2.3</version> <!-- Match your Javalin version -->
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>6.1.3</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
 		    <groupId>io.javalin</groupId>
 		    <artifactId>javalin-rendering-jte</artifactId>
 		    <version>7.0.0</version>
